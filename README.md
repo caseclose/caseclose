@@ -74,11 +74,13 @@
 <p><a href="https://github.com/caseclose/my-skill-hub/stargazers"><img src="https://img.shields.io/github/stars/caseclose/my-skill-hub?style=flat-square&amp;label=stars&amp;color=377d76" alt="my-skill-hub stars" /></a></p>
 <p>A collection of open-source agent skills I created.</p>
 <ul>
+<li><b>Mac Remote Control</b> — Drive macOS desktop apps from mobile via <a href="https://github.com/caseclose/mac-remote-control-via-opencode"><b>OpenCode</b></a> (<code>AXUIElement</code> + Vision OCR) or <a href="https://github.com/caseclose/mac-remote-control-via-wb"><b>WorkBuddy</b></a> (window capture + stability polling)</li>
 <li><a href="https://github.com/caseclose/explain-your-work"><b>Explain Your Work</b></a> — Use <code>eyw</code> to turn run logs into a one-page brief and rehearse follow-up questions. <a href="https://caseclose.github.io/explain-your-work/">Try a rehearsal question</a></li>
 <li><a href="https://github.com/caseclose/human-format"><b>Human Format</b></a> — Polish Chinese weekly &amp; technical reports (remove Han-ASCII spacing, AI templates, and jargon) with <code>check_spacing.py</code>. <a href="https://caseclose.github.io/human-format/">Try the live checker</a></li>
+<li><a href="https://github.com/caseclose/brain-dump-skill"><b>Brain Dump</b></a> — Zero-friction capture of scattered ideas and todos into <code>BRAINDUMP.md</code></li>
 <li><a href="https://github.com/caseclose/computer-use-skill"><b>Computer Use Skill</b></a> — Browser &amp; macOS app automation</li>
 <li><a href="https://github.com/caseclose/html-viewer-skill"><b>HTML Viewer</b></a> — Local data pages &amp; dashboards</li>
-<li><a href="https://github.com/caseclose/gpu_utl_occupy_skill"><b>GPU Occupy</b></a> — Controlled GPU workloads &amp; utilization</li>
+<li><a href="https://github.com/caseclose/gpu_utl_occupy_skill"><b>GPU Occupy</b></a> — Controlled GPU/MLU/NPU workloads &amp; monitoring dashboard</li>
 </ul>
 
 </td></tr>
