@@ -102,7 +102,7 @@
 </td></tr>
 <tr><td colspan="2">
 <p><sub>04 / DEEPSEEK HARNESS PLUGIN</sub></p>
-<h3><a href="https://github.com/caseclose/dsh-whip-supervisor">dsh-whip-supervisor</a></h3>
+<h3><img src="./assets/dsh-whip-supervisor.svg" height="22" alt="" /> &nbsp;<a href="https://github.com/caseclose/dsh-whip-supervisor">dsh-whip-supervisor</a></h3>
 <p><a href="https://github.com/caseclose/dsh-whip-supervisor/stargazers"><img src="https://img.shields.io/github/stars/caseclose/dsh-whip-supervisor?style=flat-square&amp;label=stars&amp;color=377d76" alt="dsh-whip-supervisor stars" /></a> <a href="https://www.npmjs.com/package/dsh-whip-supervisor"><img src="https://img.shields.io/npm/v/dsh-whip-supervisor?style=flat-square&amp;label=npm&amp;color=284b55" alt="dsh-whip-supervisor npm" /></a> <a href="https://caseclose.github.io/dsh-whip-supervisor/?lang=en" title="Project page"><img height="20" src="./assets/actions/project-en.svg" alt="Project page" /></a> <a href="https://github.com/caseclose/dsh-whip-supervisor" title="Repository"><img height="20" src="./assets/actions/repository-en.svg" alt="Repository" /></a></p>
 <p><b>Supervisor model plugin for DeepSeek Harness (DSH).</b> Watches main-agent sessions and asks an independent supervisor model to inject a sanitized one-line <code>notice</code> via <code>agent.steer()</code> whenever the main model keeps calling tools in silence or tries to close a turn with zero user-visible text. Zero dependencies, with cooldown, per-turn caps, static fallback, and subagent isolation.</p>
 
@@ -113,14 +113,14 @@
 <tr>
 <td width="50%" valign="top">
 <p><sub>05 / DESKTOP COMPANIONS</sub></p>
-<h3><a href="https://caseclose.github.io/kimi-work-pets/">Kimi Work Pets</a></h3>
+<h3><img src="./assets/kimi-work-pets.png" height="22" alt="" /> &nbsp;<a href="https://caseclose.github.io/kimi-work-pets/">Kimi Work Pets</a></h3>
 <p><a href="https://github.com/caseclose/kimi-work-pets/stargazers"><img src="https://img.shields.io/github/stars/caseclose/kimi-work-pets?style=flat-square&amp;label=stars&amp;color=377d76" alt="kimi-work-pets stars" /></a> <a href="https://caseclose.github.io/kimi-work-pets/" title="Gallery &amp; demo"><img height="20" src="./assets/actions/gallery-en.svg" alt="Gallery &amp; demo" /></a></p>
 <p>One-click installation of 14 Codex Pets community sprites for Kimi Work. Hover interactions and gaze-following head tracking on macOS &amp; Windows.</p>
 
 </td>
 <td width="50%" valign="top">
 <p><sub>06 / EVERYDAY TOOLS</sub></p>
-<h3><a href="https://github.com/caseclose/work-encourager-open">Work Encourager</a></h3>
+<h3><img src="./assets/work-encourager.png" height="22" alt="" /> &nbsp;<a href="https://github.com/caseclose/work-encourager-open">Work Encourager</a></h3>
 <p><a href="https://github.com/caseclose/work-encourager-open/stargazers"><img src="https://img.shields.io/github/stars/caseclose/work-encourager-open?style=flat-square&amp;label=stars&amp;color=377d76" alt="work-encourager-open stars" /></a> <a href="https://caseclose.github.io/work-encourager-open/" title="Live demo"><img height="20" src="./assets/actions/demo-en.svg" alt="Live demo" /></a> <a href="https://github.com/caseclose/work-encourager-open/releases/latest" title="macOS"><img height="20" src="./assets/actions/download-en.svg" alt="macOS" /></a></p>
 <p>A real-time earnings tracker that turns working minutes into visible progress and motivating goals. Web app and native macOS menu bar utility.</p>
 
@@ -129,7 +129,7 @@
 <tr>
 <td width="50%" valign="top">
 <p><sub>07 / TASK MANAGEMENT</sub></p>
-<h3><a href="https://caseclose.github.io/cadence/">Cadence</a></h3>
+<h3><img src="./assets/cadence.svg" height="22" alt="" /> &nbsp;<a href="https://caseclose.github.io/cadence/">Cadence</a></h3>
 <p> <a href="https://caseclose.github.io/cadence/" title="Project page"><img height="20" src="./assets/actions/project-en.svg" alt="Project page" /></a></p>
 <p>A CPU-scheduling-inspired task manager for multi-task life, with task suspension and adaptive backoff polling reminders.</p>
 
@@ -145,14 +145,14 @@
 <tr>
 <td width="50%" valign="top">
 <p><sub>09 / NATIVE MACOS</sub></p>
-<h3><a href="https://github.com/caseclose/YouTubeMusic-MacOS">YouTubeMusic-MacOS</a></h3>
+<h3><img src="./assets/youtubemusic.png" height="22" alt="" /> &nbsp;<a href="https://github.com/caseclose/YouTubeMusic-MacOS">YouTubeMusic-MacOS</a></h3>
 <p> <a href="https://github.com/caseclose/YouTubeMusic-MacOS" title="Repository"><img height="20" src="./assets/actions/repository-en.svg" alt="Repository" /></a></p>
 <p>A native YouTube Music desktop client with media keys, menu bar tray, and Control Center integration.</p>
 
 </td>
 <td width="50%" valign="top">
 <p><sub>10 / WRITING TOOLS</sub></p>
-<h3><a href="https://github.com/caseclose/mymd-editor">Mymd-editor</a></h3>
+<h3><img src="./assets/mymd-editor.svg" height="22" alt="" /> &nbsp;<a href="https://github.com/caseclose/mymd-editor">Mymd-editor</a></h3>
 <p> <a href="https://github.com/caseclose/mymd-editor" title="Repository"><img height="20" src="./assets/actions/repository-en.svg" alt="Repository" /></a></p>
 <p>A Typora-style Markdown editor for Windows.<br /><sub>Electron · Milkdown</sub></p>
 
