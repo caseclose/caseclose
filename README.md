@@ -25,7 +25,7 @@
 - 🔭 I'm currently working on: **Agent(@WeChat Xiaowei, 小微)** · **WeLM-Image-V1(@WeChat Xiaowei, 微信小微生图/编辑模型)** · **GUI Agent** · **Multimodal Understanding (VLM)** · **Code-driven Generation** · **AIGC**
 - 🌱 I'm currently learning: Agentic systems / Harness & unified multimodal models & code generation (HTML / CSS / SVG / LaTeX) · 📈 stock investing
 
-- 🛠️ I actively contribute to the open-source community as a **Contributor** to [OpenCode](https://github.com/anomalyco/opencode), an open-source agent harness, focusing on plugin runtimes, developer-tool integration, and interaction consistency through bug analysis and regression tests.
+- 🛠️ I actively contribute to the open-source community as a **Contributor** to [OpenCode](https://github.com/anomalyco/opencode) (open-source agent harness) and [Open Skydive](https://github.com/Valen-Team/open-skydive) (voice- and vision-driven desktop GUI agent), focusing on plugin runtimes, desktop drivers, planner/MCP reliability, and regression tests.
 
 <h3>Education</h3>
 <p><img src="./assets/pku.png" height="24" alt="PKU" /> &nbsp; <b>Peking University</b> · M.S. in Computer Science and Technology<br /><sub>School of Electronic and Computer Engineering · 2024.09 – 2027.06</sub></p>
@@ -46,6 +46,19 @@
 </td></tr>
 <tr>
 <td width="50%" valign="top">
+<h3><a href="https://github.com/Valen-Team/open-skydive">Open Skydive</a></h3>
+<p><a href="https://github.com/Valen-Team/open-skydive/stargazers"><img src="https://img.shields.io/github/stars/Valen-Team/open-skydive?style=flat-square&amp;label=stars&amp;color=377d76" alt="Open Skydive stars" /></a> <a href="https://github.com/Valen-Team/open-skydive/pulls?q=is%3Apr+author%3Acaseclose"><img src="https://img.shields.io/badge/PRs-284b55?style=flat-square&amp;logo=github&amp;logoColor=white" alt="View all Open Skydive PRs" /></a></p>
+
+<p><sub>VOICE &amp; VISION DESKTOP GUI AGENT · CONTRIBUTOR</sub></p>
+<ul>
+<li><b>Desktop drivers &amp; capture</b> — X11 driver hardening, focus/takeover guards, viewport &amp; capture validation</li>
+<li><b>Planners &amp; OCR</b> — stream/redirect cleanup, TSV &amp; bbox bounds, goal verification guards</li>
+<li><b>MCP bridge &amp; voice flow</b> — JSON/token checks, ambiguity rejection, rolling/incremental speech safety</li>
+</ul>
+<p><sub>Driver &amp; planner reliability · Unit test harnesses</sub></p>
+<p><b>Merged (13 PRs):</b> <a href="https://github.com/Valen-Team/open-skydive/pull/19">#19</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/20">#20</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/21">#21</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/22">#22</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/23">#23</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/24">#24</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/25">#25</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/26">#26</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/27">#27</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/28">#28</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/30">#30</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/31">#31</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/32">#32</a></p>
+</td>
+<td width="50%" valign="top">
 <h3><a href="https://github.com/anomalyco/opencode">OpenCode</a></h3>
 <p><a href="https://github.com/anomalyco/opencode/stargazers"><img src="https://img.shields.io/github/stars/anomalyco/opencode?style=flat-square&amp;label=stars&amp;color=377d76" alt="OpenCode stars" /></a> <a href="https://github.com/anomalyco/opencode/pulls?q=is%3Apr+author%3Acaseclose"><img src="https://img.shields.io/badge/PRs-284b55?style=flat-square&amp;logo=github&amp;logoColor=white" alt="View all OpenCode PRs" /></a></p>
 
@@ -58,7 +71,9 @@
 <p><sub>Reproducible bug analysis · Regression tests</sub></p>
 <p><b>Merged:</b> <a href="https://github.com/anomalyco/opencode/pull/62079">#62079</a> · <a href="https://github.com/anomalyco/opencode/pull/62098">#62098</a></p>
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td colspan="2" valign="top">
 <h3><a href="https://github.com/MLNLP-World/Top-AI-Conferences-Paper-with-Code">Top AI Papers with Code</a></h3>
 <p><a href="https://github.com/MLNLP-World/Top-AI-Conferences-Paper-with-Code/stargazers"><img src="https://img.shields.io/github/stars/MLNLP-World/Top-AI-Conferences-Paper-with-Code?style=flat-square&amp;label=stars&amp;color=377d76" alt="Top AI Papers with Code stars" /></a> <a href="https://github.com/MLNLP-World/Top-AI-Conferences-Paper-with-Code"><img src="https://img.shields.io/badge/Repository-284b55?style=flat-square&amp;logo=github&amp;logoColor=white" alt="View repository" /></a></p>
 

@@ -25,7 +25,7 @@
 - 🔭 当前研究与工作方向：**Agent（@微信小微）** · **WeLM-Image-V1（@微信小微，生图/编辑模型）** · **GUI Agent** · **多模态理解（VLM）** · **代码驱动生成（Code-driven Generation）** · **AIGC**
 - 🌱 正在深入探索：多模态智能体系统 / Harness、统一理解生成基座模型与代码渲染合成（HTML / CSS / SVG / LaTeX） · 📈 美股量化与投资
 
-- 🛠️ 积极参与开源社区，是开源 Agent Harness [OpenCode](https://github.com/anomalyco/opencode) 的 **Contributor**，关注插件运行时、开发工具集成与交互一致性，通过问题分析与回归测试推进修复。
+- 🛠️ 积极参与开源社区，是开源 Agent Harness [OpenCode](https://github.com/anomalyco/opencode) 与语音/视觉桌面 GUI Agent [Open Skydive](https://github.com/Valen-Team/open-skydive) 的 **Contributor**，关注插件运行时、桌面控制驱动、Planner/MCP 可靠性与回归测试。
 
 <h3>教育背景</h3>
 <p><img src="./assets/pku.png" height="24" alt="PKU" /> &nbsp; <b>北京大学</b> · 计算机科学与技术硕士研究生<br /><sub>信息工程学院 · 2024.09 – 2027.06</sub></p>
@@ -46,6 +46,19 @@
 </td></tr>
 <tr>
 <td width="50%" valign="top">
+<h3><a href="https://github.com/Valen-Team/open-skydive">Open Skydive</a></h3>
+<p><a href="https://github.com/Valen-Team/open-skydive/stargazers"><img src="https://img.shields.io/github/stars/Valen-Team/open-skydive?style=flat-square&amp;label=stars&amp;color=377d76" alt="Open Skydive stars" /></a> <a href="https://github.com/Valen-Team/open-skydive/pulls?q=is%3Apr+author%3Acaseclose"><img src="https://img.shields.io/badge/PRs-284b55?style=flat-square&amp;logo=github&amp;logoColor=white" alt="查看全部 Open Skydive PR" /></a></p>
+
+<p><sub>语音与视觉桌面 GUI Agent · Contributor</sub></p>
+<ul>
+<li><b>桌面控制与采图</b> — X11 驱动加固、焦点与接管保护、视口与截屏边界校验</li>
+<li><b>Planner 与 OCR</b> — 流式响应与重定向清理、TSV/bbox 越界校验、目标核验保护</li>
+<li><b>MCP 桥接与语音流</b> — JSON/Token 校验、歧义动作拒绝、滚动与增量语音安全</li>
+</ul>
+<p><sub>驱动与规划器可靠性 · 单元测试桩</sub></p>
+<p><b>已合入（13 PRs）：</b> <a href="https://github.com/Valen-Team/open-skydive/pull/19">#19</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/20">#20</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/21">#21</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/22">#22</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/23">#23</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/24">#24</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/25">#25</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/26">#26</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/27">#27</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/28">#28</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/30">#30</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/31">#31</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/32">#32</a></p>
+</td>
+<td width="50%" valign="top">
 <h3><a href="https://github.com/anomalyco/opencode">OpenCode</a></h3>
 <p><a href="https://github.com/anomalyco/opencode/stargazers"><img src="https://img.shields.io/github/stars/anomalyco/opencode?style=flat-square&amp;label=stars&amp;color=377d76" alt="OpenCode stars" /></a> <a href="https://github.com/anomalyco/opencode/pulls?q=is%3Apr+author%3Acaseclose"><img src="https://img.shields.io/badge/PRs-284b55?style=flat-square&amp;logo=github&amp;logoColor=white" alt="查看全部 OpenCode PR" /></a></p>
 
@@ -58,7 +71,9 @@
 <p><sub>可复现的问题分析 · 回归测试</sub></p>
 <p><b>已合入：</b> <a href="https://github.com/anomalyco/opencode/pull/62079">#62079</a> · <a href="https://github.com/anomalyco/opencode/pull/62098">#62098</a></p>
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td colspan="2" valign="top">
 <h3><a href="https://github.com/MLNLP-World/Top-AI-Conferences-Paper-with-Code">Top AI Papers with Code</a></h3>
 <p><a href="https://github.com/MLNLP-World/Top-AI-Conferences-Paper-with-Code/stargazers"><img src="https://img.shields.io/github/stars/MLNLP-World/Top-AI-Conferences-Paper-with-Code?style=flat-square&amp;label=stars&amp;color=377d76" alt="Top AI Papers with Code stars" /></a> <a href="https://github.com/MLNLP-World/Top-AI-Conferences-Paper-with-Code"><img src="https://img.shields.io/badge/Repository-284b55?style=flat-square&amp;logo=github&amp;logoColor=white" alt="查看仓库" /></a></p>
 
