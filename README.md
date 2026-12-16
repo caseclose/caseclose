@@ -22,7 +22,7 @@
 
 <h3>Research & Work</h3>
 
-- 🔭 I'm currently working on: **Agent(@WeChat Xiaowei, 小微)** · **WeLM-Image-V1(@WeChat Xiaowei, 微信小微生图/编辑模型)** · **GUI Agent** · **Multimodal Understanding (VLM)** · **Code-driven Generation** · **AIGC**
+- 🔭 I'm currently working on: **Agent(@WeChat Xiaowei, 小微)** · **WeLM-Image-V1(@WeChat Xiaowei, 微信小微生图/编辑模型)** · **GUI Agent** · **Computer Use Agent** · **Multimodal Understanding (VLM)** · **Code-driven Generation** · **AIGC**
 - 🌱 I'm currently learning: Agentic systems / Harness & unified multimodal models & code generation (HTML / CSS / SVG / LaTeX) · 📈 stock investing
 
 - 🛠️ I actively contribute to the open-source community as a **Core Contributor** to [Open Skydive](https://github.com/Valen-Team/open-skydive) (voice- and vision-driven desktop GUI agent) and a **Contributor** to [OpenCode](https://github.com/anomalyco/opencode) (open-source agent harness).

@@ -22,7 +22,7 @@
 
 <h3>研究与工作</h3>
 
-- 🔭 当前研究与工作方向：**Agent（@微信小微）** · **WeLM-Image-V1（@微信小微，生图/编辑模型）** · **GUI Agent** · **多模态理解（VLM）** · **代码驱动生成（Code-driven Generation）** · **AIGC**
+- 🔭 当前研究与工作方向：**Agent（@微信小微）** · **WeLM-Image-V1（@微信小微，生图/编辑模型）** · **GUI Agent** · **Computer Use Agent** · **多模态理解（VLM）** · **代码驱动生成（Code-driven Generation）** · **AIGC**
 - 🌱 正在深入探索：多模态智能体系统 / Harness、统一理解生成基座模型与代码渲染合成（HTML / CSS / SVG / LaTeX） · 📈 美股量化与投资
 
 - 🛠️ 积极参与开源社区，是语音与视觉桌面 GUI Agent [Open Skydive](https://github.com/Valen-Team/open-skydive) 的 **Core Contributor（核心贡献者）**，以及开源 Agent Harness [OpenCode](https://github.com/anomalyco/opencode) 的 **Contributor**。
