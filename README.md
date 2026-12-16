@@ -25,7 +25,7 @@
 - 🔭 I'm currently working on: **Agent(@WeChat Xiaowei, 小微)** · **WeLM-Image-V1(@WeChat Xiaowei, 微信小微生图/编辑模型)** · **GUI Agent** · **Multimodal Understanding (VLM)** · **Code-driven Generation** · **AIGC**
 - 🌱 I'm currently learning: Agentic systems / Harness & unified multimodal models & code generation (HTML / CSS / SVG / LaTeX) · 📈 stock investing
 
-- 🛠️ I actively contribute to the open-source community as a **Contributor** to [OpenCode](https://github.com/anomalyco/opencode) (open-source agent harness) and [Open Skydive](https://github.com/Valen-Team/open-skydive) (voice- and vision-driven desktop GUI agent), focusing on plugin runtimes, desktop drivers, planner/MCP reliability, and regression tests.
+- 🛠️ I actively contribute to the open-source community as a **Core Contributor** to [Open Skydive](https://github.com/Valen-Team/open-skydive) (voice- and vision-driven desktop GUI agent) and a **Contributor** to [OpenCode](https://github.com/anomalyco/opencode) (open-source agent harness).
 
 <h3>Education</h3>
 <p><img src="./assets/pku.png" height="24" alt="PKU" /> &nbsp; <b>Peking University</b> · M.S. in Computer Science and Technology<br /><sub>School of Electronic and Computer Engineering · 2024.09 – 2027.06</sub></p>
@@ -47,16 +47,17 @@
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Valen-Team/open-skydive">Open Skydive</a></h3>
-<p><a href="https://github.com/Valen-Team/open-skydive/stargazers"><img src="https://img.shields.io/github/stars/Valen-Team/open-skydive?style=flat-square&amp;label=stars&amp;color=377d76" alt="Open Skydive stars" /></a> <a href="https://github.com/Valen-Team/open-skydive/pulls?q=is%3Apr+author%3Acaseclose"><img src="https://img.shields.io/badge/PRs-284b55?style=flat-square&amp;logo=github&amp;logoColor=white" alt="View all Open Skydive PRs" /></a></p>
+<p><a href="https://github.com/Valen-Team/open-skydive/stargazers"><img src="https://img.shields.io/github/stars/Valen-Team/open-skydive?style=flat-square&amp;label=stars&amp;color=377d76" alt="Open Skydive stars" /></a> <a href="https://github.com/Valen-Team/open-skydive/pulls?q=is%3Apr+author%3Acaseclose"><img src="https://img.shields.io/badge/15%20Merged%20PRs-284b55?style=flat-square&amp;logo=github&amp;logoColor=white" alt="View all Open Skydive PRs" /></a></p>
 
-<p><sub>VOICE &amp; VISION DESKTOP GUI AGENT · CONTRIBUTOR</sub></p>
+<p><sub>VOICE &amp; VISION DESKTOP GUI AGENT · CORE CONTRIBUTOR</sub></p>
+<p>An open-source cross-platform desktop GUI agent for steering apps with English/Mandarin speech or text — combining local ASR &amp; OCR, single/dual-brain VLM planning, live human-in-the-loop click review &amp; takeover safety, and MCP integration for coding agents.</p>
 <ul>
-<li><b>Desktop drivers &amp; capture</b> — X11 driver hardening, focus/takeover guards, viewport &amp; capture validation</li>
-<li><b>Planners &amp; OCR</b> — stream/redirect cleanup, TSV &amp; bbox bounds, goal verification guards</li>
-<li><b>MCP bridge &amp; voice flow</b> — JSON/token checks, ambiguity rejection, rolling/incremental speech safety</li>
+<li><b>Core focus</b> — cross-platform desktop drivers (X11 / macOS / Windows), vision/OCR/action-stream planners, MCP bridge, and rolling speech execution</li>
 </ul>
-<p><sub>Driver &amp; planner reliability · Unit test harnesses</sub></p>
-<p><b>Merged (13 PRs):</b> <a href="https://github.com/Valen-Team/open-skydive/pull/19">#19</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/20">#20</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/21">#21</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/22">#22</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/23">#23</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/24">#24</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/25">#25</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/26">#26</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/27">#27</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/28">#28</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/30">#30</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/31">#31</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/32">#32</a></p>
+<details>
+<summary><b>Merged PRs (15)</b></summary>
+<p><a href="https://github.com/Valen-Team/open-skydive/pull/19">#19</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/20">#20</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/21">#21</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/22">#22</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/23">#23</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/24">#24</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/25">#25</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/26">#26</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/27">#27</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/28">#28</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/30">#30</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/31">#31</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/32">#32</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/39">#39</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/40">#40</a></p>
+</details>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/anomalyco/opencode">OpenCode</a></h3>

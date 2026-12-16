@@ -25,7 +25,7 @@
 - 🔭 当前研究与工作方向：**Agent（@微信小微）** · **WeLM-Image-V1（@微信小微，生图/编辑模型）** · **GUI Agent** · **多模态理解（VLM）** · **代码驱动生成（Code-driven Generation）** · **AIGC**
 - 🌱 正在深入探索：多模态智能体系统 / Harness、统一理解生成基座模型与代码渲染合成（HTML / CSS / SVG / LaTeX） · 📈 美股量化与投资
 
-- 🛠️ 积极参与开源社区，是开源 Agent Harness [OpenCode](https://github.com/anomalyco/opencode) 与语音/视觉桌面 GUI Agent [Open Skydive](https://github.com/Valen-Team/open-skydive) 的 **Contributor**，关注插件运行时、桌面控制驱动、Planner/MCP 可靠性与回归测试。
+- 🛠️ 积极参与开源社区，是语音与视觉桌面 GUI Agent [Open Skydive](https://github.com/Valen-Team/open-skydive) 的 **Core Contributor（核心贡献者）**，以及开源 Agent Harness [OpenCode](https://github.com/anomalyco/opencode) 的 **Contributor**。
 
 <h3>教育背景</h3>
 <p><img src="./assets/pku.png" height="24" alt="PKU" /> &nbsp; <b>北京大学</b> · 计算机科学与技术硕士研究生<br /><sub>信息工程学院 · 2024.09 – 2027.06</sub></p>
@@ -47,16 +47,17 @@
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Valen-Team/open-skydive">Open Skydive</a></h3>
-<p><a href="https://github.com/Valen-Team/open-skydive/stargazers"><img src="https://img.shields.io/github/stars/Valen-Team/open-skydive?style=flat-square&amp;label=stars&amp;color=377d76" alt="Open Skydive stars" /></a> <a href="https://github.com/Valen-Team/open-skydive/pulls?q=is%3Apr+author%3Acaseclose"><img src="https://img.shields.io/badge/PRs-284b55?style=flat-square&amp;logo=github&amp;logoColor=white" alt="查看全部 Open Skydive PR" /></a></p>
+<p><a href="https://github.com/Valen-Team/open-skydive/stargazers"><img src="https://img.shields.io/github/stars/Valen-Team/open-skydive?style=flat-square&amp;label=stars&amp;color=377d76" alt="Open Skydive stars" /></a> <a href="https://github.com/Valen-Team/open-skydive/pulls?q=is%3Apr+author%3Acaseclose"><img src="https://img.shields.io/badge/15%20Merged%20PRs-284b55?style=flat-square&amp;logo=github&amp;logoColor=white" alt="查看全部 Open Skydive PR" /></a></p>
 
-<p><sub>语音与视觉桌面 GUI Agent · Contributor</sub></p>
+<p><sub>语音与视觉桌面 GUI Agent · 核心贡献者（Core Contributor）</sub></p>
+<p>面向跨平台桌面的开源语音/视觉 GUI Agent，支持用中英文口述或文本指令操控桌面应用——集成端侧语音识别与 OCR 定位、单/双脑 VLM 规划与核验、点击前人工确认与即时接管安全机制，以及面向编程 Agent 的 MCP 接入。</p>
 <ul>
-<li><b>桌面控制与采图</b> — X11 驱动加固、焦点与接管保护、视口与截屏边界校验</li>
-<li><b>Planner 与 OCR</b> — 流式响应与重定向清理、TSV/bbox 越界校验、目标核验保护</li>
-<li><b>MCP 桥接与语音流</b> — JSON/Token 校验、歧义动作拒绝、滚动与增量语音安全</li>
+<li><b>核心参与</b> — 跨平台桌面控制驱动（X11 / macOS / Windows）、视觉/OCR/动作流规划链路、MCP 桥接与流式语音执行</li>
 </ul>
-<p><sub>驱动与规划器可靠性 · 单元测试桩</sub></p>
-<p><b>已合入（13 PRs）：</b> <a href="https://github.com/Valen-Team/open-skydive/pull/19">#19</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/20">#20</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/21">#21</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/22">#22</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/23">#23</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/24">#24</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/25">#25</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/26">#26</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/27">#27</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/28">#28</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/30">#30</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/31">#31</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/32">#32</a></p>
+<details>
+<summary><b>已合入 PRs（15）</b></summary>
+<p><a href="https://github.com/Valen-Team/open-skydive/pull/19">#19</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/20">#20</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/21">#21</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/22">#22</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/23">#23</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/24">#24</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/25">#25</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/26">#26</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/27">#27</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/28">#28</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/30">#30</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/31">#31</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/32">#32</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/39">#39</a> · <a href="https://github.com/Valen-Team/open-skydive/pull/40">#40</a></p>
+</details>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/anomalyco/opencode">OpenCode</a></h3>
