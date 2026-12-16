@@ -46,7 +46,7 @@
 </td></tr>
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/Valen-Team/open-skydive">Open Skydive</a></h3>
+<h3><img src="./assets/open-skydive.svg" height="22" alt="" /> &nbsp;<a href="https://github.com/Valen-Team/open-skydive">Open Skydive</a></h3>
 <p><a href="https://github.com/Valen-Team/open-skydive/stargazers"><img src="https://img.shields.io/github/stars/Valen-Team/open-skydive?style=flat-square&amp;label=stars&amp;color=377d76" alt="Open Skydive stars" /></a> <a href="https://github.com/Valen-Team/open-skydive/pulls?q=is%3Apr+author%3Acaseclose"><img src="https://img.shields.io/badge/15%20Merged%20PRs-284b55?style=flat-square&amp;logo=github&amp;logoColor=white" alt="View all Open Skydive PRs" /></a></p>
 
 <p><sub>VOICE &amp; VISION DESKTOP GUI AGENT · CORE CONTRIBUTOR</sub></p>
@@ -60,7 +60,7 @@
 </details>
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/anomalyco/opencode">OpenCode</a></h3>
+<h3><img src="./assets/opencode.svg" height="22" alt="" /> &nbsp;<a href="https://github.com/anomalyco/opencode">OpenCode</a></h3>
 <p><a href="https://github.com/anomalyco/opencode/stargazers"><img src="https://img.shields.io/github/stars/anomalyco/opencode?style=flat-square&amp;label=stars&amp;color=377d76" alt="OpenCode stars" /></a> <a href="https://github.com/anomalyco/opencode/pulls?q=is%3Apr+author%3Acaseclose"><img src="https://img.shields.io/badge/PRs-284b55?style=flat-square&amp;logo=github&amp;logoColor=white" alt="View all OpenCode PRs" /></a></p>
 
 <p><sub>OPEN-SOURCE AGENT HARNESS · CONTRIBUTOR</sub></p>
