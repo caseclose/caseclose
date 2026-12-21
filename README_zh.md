@@ -25,7 +25,7 @@
 - 🔭 当前研究与工作方向：**Agent（@微信小微）** · **WeLM-Image-V1（@微信小微，生图/编辑模型）** · **GUI Agent** · **Computer Use Agent** · **多模态理解（VLM）** · **代码驱动生成（Code-driven Generation）** · **AIGC**
 - 🌱 正在深入探索：多模态智能体系统 / Harness、统一理解生成基座模型与代码渲染合成（HTML / CSS / SVG / LaTeX） · 📈 美股量化与投资
 
-- 🛠️ 积极参与开源社区，是语音与视觉桌面 GUI Agent [Open Skydive](https://github.com/Valen-Team/open-skydive) 的 **Core Contributor（核心贡献者）**、开源 Agent Harness [OpenCode](https://github.com/anomalyco/opencode) 的 **Contributor**，也是上架 DeepSeek Harness 官方插件市场与 npm 的 [dsh-whip-supervisor](https://github.com/caseclose/dsh-whip-supervisor) 作者（**累计下载 1.1k+**）。
+- 🛠️ 积极参与开源社区，是语音与视觉桌面 GUI Agent [Open Skydive](https://github.com/Valen-Team/open-skydive)（**530+ stars**）的 **Core Contributor（核心贡献者）**、开源 Agent Harness [OpenCode](https://github.com/anomalyco/opencode)（**234k+ stars**）的 **Contributor**，也是上架 DeepSeek Harness 官方插件市场与 npm 的 [dsh-whip-supervisor](https://github.com/caseclose/dsh-whip-supervisor) 作者（**累计下载 1.1k+**）。
 
 <h3>教育背景</h3>
 <p><img src="./assets/pku.png" height="24" alt="PKU" /> &nbsp; <b>北京大学</b> · 计算机科学与技术硕士研究生<br /><sub>信息工程学院 · 2024.09 – 2027.06</sub></p>

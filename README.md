@@ -25,7 +25,7 @@
 - 🔭 I'm currently working on: **Agent(@WeChat Xiaowei, 小微)** · **WeLM-Image-V1(@WeChat Xiaowei, 微信小微生图/编辑模型)** · **GUI Agent** · **Computer Use Agent** · **Multimodal Understanding (VLM)** · **Code-driven Generation** · **AIGC**
 - 🌱 I'm currently learning: Agentic systems / Harness & unified multimodal models & code generation (HTML / CSS / SVG / LaTeX) · 📈 stock investing
 
-- 🛠️ I actively contribute to the open-source community as a **Core Contributor** to [Open Skydive](https://github.com/Valen-Team/open-skydive) (voice- and vision-driven desktop GUI agent), a **Contributor** to [OpenCode](https://github.com/anomalyco/opencode) (open-source agent harness), and the author of [dsh-whip-supervisor](https://github.com/caseclose/dsh-whip-supervisor) (**1.1k+ downloads** on the official DeepSeek Harness Plugin Market & npm).
+- 🛠️ I actively contribute to the open-source community as a **Core Contributor** to [Open Skydive](https://github.com/Valen-Team/open-skydive) (voice- and vision-driven desktop GUI agent, **530+ stars**), a **Contributor** to [OpenCode](https://github.com/anomalyco/opencode) (open-source agent harness, **234k+ stars**), and the author of [dsh-whip-supervisor](https://github.com/caseclose/dsh-whip-supervisor) (**1.1k+ downloads** on the official DeepSeek Harness Plugin Market & npm).
 
 <h3>Education</h3>
 <p><img src="./assets/pku.png" height="24" alt="PKU" /> &nbsp; <b>Peking University</b> · M.S. in Computer Science and Technology<br /><sub>School of Electronic and Computer Engineering · 2024.09 – 2027.06</sub></p>
