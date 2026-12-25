@@ -25,7 +25,7 @@
 - 🔭 当前研究与工作方向：**Agent（@微信小微）** · **WeLM-Image-V1（@微信小微，生图/编辑模型）** · **GUI Agent** · **Computer Use Agent** · **多模态理解（VLM）** · **代码驱动生成（Code-driven Generation）** · **AIGC**
 - 🌱 正在深入探索：多模态智能体系统 / Harness、统一理解生成基座模型与代码渲染合成（HTML / CSS / SVG / LaTeX） · 📈 美股量化与投资
 
-- 🛠️ 积极参与开源社区，是语音与视觉桌面 GUI Agent [Open Skydive](https://github.com/Valen-Team/open-skydive)（**530+ stars**）的 **Core Contributor（核心贡献者）**、开源 Agent Harness [OpenCode](https://github.com/anomalyco/opencode)（**234k+ stars**）的 **Contributor**，也是上架 DeepSeek Harness 官方插件市场与 npm 的 [dsh-whip-supervisor](https://github.com/caseclose/dsh-whip-supervisor) 作者（**累计下载 1.1k+**）。
+- 🛠️ 积极参与开源社区，是语音与视觉桌面 GUI Agent [Open Skydive](https://github.com/Valen-Team/open-skydive)（**530+ stars**）的 **Core Contributor（核心贡献者）**、开源 Agent Harness [OpenCode](https://github.com/anomalyco/opencode)（**234k+ stars**）的 **Contributor**，也是上架 DeepSeek Harness 官方插件市场与 npm 的 [dsh-whip-supervisor](https://github.com/caseclose/dsh-whip-supervisor) 作者（**累计下载 1.4k+**）。
 
 <h3>教育背景</h3>
 <p><img src="./assets/pku.png" height="24" alt="PKU" /> &nbsp; <b>北京大学</b> · 计算机科学与技术硕士研究生<br /><sub>信息工程学院 · 2024.09 – 2027.06</sub></p>
@@ -103,8 +103,8 @@
 <tr><td colspan="2">
 <p><sub>04 / DEEPSEEK HARNESS 插件</sub></p>
 <h3><img src="./assets/dsh-whip-supervisor.svg" height="22" alt="" /> &nbsp;<a href="https://github.com/caseclose/dsh-whip-supervisor">dsh-whip-supervisor</a></h3>
-<p><a href="https://github.com/caseclose/dsh-whip-supervisor/stargazers"><img src="https://img.shields.io/github/stars/caseclose/dsh-whip-supervisor?style=flat-square&amp;label=stars&amp;color=377d76" alt="dsh-whip-supervisor stars" /></a> <a href="https://www.npmjs.com/package/dsh-whip-supervisor"><img src="https://img.shields.io/badge/%E7%B4%AF%E8%AE%A1%E4%B8%8B%E8%BD%BD-1.1k%2B-317f73?style=flat-square" alt="累计下载 1.1k+" /></a> <a href="https://www.npmjs.com/package/dsh-whip-supervisor"><img src="https://img.shields.io/npm/v/dsh-whip-supervisor?style=flat-square&amp;label=npm&amp;color=284b55" alt="dsh-whip-supervisor npm" /></a> <a href="https://caseclose.github.io/dsh-whip-supervisor/" title="项目主页"><img height="20" src="./assets/actions/project-zh.svg" alt="项目主页" /></a> <a href="https://github.com/caseclose/dsh-whip-supervisor" title="仓库"><img height="20" src="./assets/actions/repository-zh.svg" alt="仓库" /></a></p>
-<p><b>DeepSeek Harness（DSH）监工鞭策插件 —— 已上架 DSH 官方插件市场与 npm，累计下载量超 1.1k。</b>主模型连续多步只思考调工具、或准备静默收尾却不写任何用户可见文字时，请独立监督模型结合 PTC 真实子工具名现写一句中文催促，通过 <code>agent.steer()</code> 作为 <code>notice</code> 注入上下文。零运行时依赖，自带每轮独立中止防跨轮注入、<code>agent/disposed</code> 回收、连续熔断与中途插话重置配额、异常静态回退及原生设置页 GUI 表单。</p>
+<p><a href="https://github.com/caseclose/dsh-whip-supervisor/stargazers"><img src="https://img.shields.io/github/stars/caseclose/dsh-whip-supervisor?style=flat-square&amp;label=stars&amp;color=377d76" alt="dsh-whip-supervisor stars" /></a> <a href="https://www.npmjs.com/package/dsh-whip-supervisor"><img src="https://img.shields.io/badge/%E7%B4%AF%E8%AE%A1%E4%B8%8B%E8%BD%BD-1.4k%2B-317f73?style=flat-square" alt="累计下载 1.4k+" /></a> <a href="https://www.npmjs.com/package/dsh-whip-supervisor"><img src="https://img.shields.io/npm/v/dsh-whip-supervisor?style=flat-square&amp;label=npm&amp;color=284b55" alt="dsh-whip-supervisor npm" /></a> <a href="https://caseclose.github.io/dsh-whip-supervisor/" title="项目主页"><img height="20" src="./assets/actions/project-zh.svg" alt="项目主页" /></a> <a href="https://github.com/caseclose/dsh-whip-supervisor" title="仓库"><img height="20" src="./assets/actions/repository-zh.svg" alt="仓库" /></a></p>
+<p><b>DeepSeek Harness（DSH）监工鞭策插件 —— 已上架 DSH 官方插件市场与 npm，累计下载量超 1.4k。</b>主模型连续多步只思考调工具、或准备静默收尾却不写任何用户可见文字时，请独立监督模型结合 PTC 真实子工具名现写一句中文催促，通过 <code>agent.steer()</code> 作为 <code>notice</code> 注入上下文。零运行时依赖，自带每轮独立中止防跨轮注入、<code>agent/disposed</code> 回收、连续熔断与中途插话重置配额、异常静态回退及原生设置页 GUI 表单。</p>
 
 </td></tr>
 </table>
