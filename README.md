@@ -111,7 +111,7 @@
 <p><sub>05 / AI-NATIVE LIFE OS &amp; HUD</sub></p>
 <h3><img src="./assets/vice-life-hud.svg" height="22" alt="" /> &nbsp;<a href="https://caseclose.github.io/vice-life-hud/">VICE LIFE HUD</a></h3>
 <p><a href="https://github.com/caseclose/vice-life-hud/stargazers"><img src="https://img.shields.io/github/stars/caseclose/vice-life-hud?style=flat-square&amp;label=stars&amp;color=377d76" alt="vice-life-hud stars" /></a> <a href="https://caseclose.github.io/vice-life-hud/" title="Project page"><img height="20" src="./assets/actions/project-en.svg" alt="Project page" /></a> <a href="https://caseclose.github.io/vice-life-hud/demo/" title="Live demo"><img height="20" src="./assets/actions/demo-en.svg" alt="Live demo" /></a> <a href="https://github.com/caseclose/vice-life-hud" title="Repository"><img height="20" src="./assets/actions/repository-en.svg" alt="Repository" /></a></p>
-<p><b>Local-first, Git-backed, AI-native Life OS &amp; gamified real-time HUD.</b> Turns plain Markdown journals, append-only behavioral JSONL streams, and an isolated private finance ledger into a live 5-theme command center — complete with a native Swift macOS menu bar companion app, Cloudflare Pages / Vercel private PWA sync, and a 49-station VICE FM companion radio.</p>
+<p><b>Local-first, Git-backed, AI-native Life OS &amp; gamified real-time HUD.</b> Turns plain Markdown journals, append-only behavioral JSONL streams, and an isolated private finance ledger into a live 6-theme command center — complete with cross-platform desktop tray / menu bar companions for <b>macOS, Windows, and Linux</b>, Cloudflare Pages / Vercel private PWA sync, and a 49-station VICE FM companion radio.</p>
 
 </td></tr>
 </table>

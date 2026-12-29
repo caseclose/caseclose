@@ -111,7 +111,7 @@
 <p><sub>05 / AI 原生人生看板与 HUD</sub></p>
 <h3><img src="./assets/vice-life-hud.svg" height="22" alt="" /> &nbsp;<a href="https://caseclose.github.io/vice-life-hud/?lang=zh">VICE LIFE HUD</a></h3>
 <p><a href="https://github.com/caseclose/vice-life-hud/stargazers"><img src="https://img.shields.io/github/stars/caseclose/vice-life-hud?style=flat-square&amp;label=stars&amp;color=377d76" alt="vice-life-hud stars" /></a> <a href="https://caseclose.github.io/vice-life-hud/?lang=zh" title="项目主页"><img height="20" src="./assets/actions/project-zh.svg" alt="项目主页" /></a> <a href="https://caseclose.github.io/vice-life-hud/demo/?lang=zh" title="在线体验"><img height="20" src="./assets/actions/demo-zh.svg" alt="在线体验" /></a> <a href="https://github.com/caseclose/vice-life-hud" title="仓库"><img height="20" src="./assets/actions/repository-zh.svg" alt="仓库" /></a></p>
-<p><b>本地优先、Git 驱动的 AI 原生人生操作系统与游戏化实时 HUD。</b>将纯文本 Markdown 日记、追加式行为事件流（JSONL）与物理隔离的私有财务仓，实时汇聚为 5 套主题的游戏化生命看板——内置原生 Swift macOS 状态栏常驻伴侣、Cloudflare Pages / Vercel 私有鉴权 PWA 与 49 台 VICE FM 伴学电台，数据 100% 掌握在自己手里。</p>
+<p><b>本地优先、Git 驱动的 AI 原生人生操作系统与游戏化实时 HUD。</b>将纯文本 Markdown 日记、追加式行为事件流（JSONL）与物理隔离的私有财务仓，实时汇聚为 6 套主题的游戏化生命看板——内置支持 <b>macOS / Windows / Linux</b> 的跨平台桌面状态栏与系统托盘伴侣、Cloudflare Pages / Vercel 私有鉴权 PWA 与 49 台 VICE FM 伴学电台，数据 100% 掌握在自己手里。</p>
 
 </td></tr>
 </table>
