@@ -107,19 +107,26 @@
 <p><b>DeepSeek Harness（DSH）监工鞭策插件 —— 已上架 DSH 官方插件市场与 npm，累计下载量超 1.6k。</b>主模型连续多步只思考调工具、或准备静默收尾却不写任何用户可见文字时，请独立监督模型结合 PTC 真实子工具名现写一句中文催促，通过 <code>agent.steer()</code> 作为 <code>notice</code> 注入上下文。零运行时依赖，自带每轮独立中止防跨轮注入、<code>agent/disposed</code> 回收、连续熔断与中途插话重置配额、异常静态回退及原生设置页 GUI 表单。</p>
 
 </td></tr>
+<tr><td colspan="2">
+<p><sub>05 / AI 原生人生看板与 HUD</sub></p>
+<h3><img src="./assets/vice-life-hud.svg" height="22" alt="" /> &nbsp;<a href="https://caseclose.github.io/vice-life-hud/?lang=zh">VICE LIFE HUD</a></h3>
+<p><a href="https://github.com/caseclose/vice-life-hud/stargazers"><img src="https://img.shields.io/github/stars/caseclose/vice-life-hud?style=flat-square&amp;label=stars&amp;color=377d76" alt="vice-life-hud stars" /></a> <a href="https://caseclose.github.io/vice-life-hud/?lang=zh" title="项目主页"><img height="20" src="./assets/actions/project-zh.svg" alt="项目主页" /></a> <a href="https://caseclose.github.io/vice-life-hud/demo/?lang=zh" title="在线体验"><img height="20" src="./assets/actions/demo-zh.svg" alt="在线体验" /></a> <a href="https://github.com/caseclose/vice-life-hud" title="仓库"><img height="20" src="./assets/actions/repository-zh.svg" alt="仓库" /></a></p>
+<p><b>本地优先、Git 驱动的 AI 原生人生操作系统与游戏化实时 HUD。</b>将纯文本 Markdown 日记、追加式行为事件流（JSONL）与物理隔离的私有财务仓，实时汇聚为 5 套主题的游戏化生命看板——内置原生 Swift macOS 状态栏常驻伴侣、Cloudflare Pages / Vercel 私有鉴权 PWA 与 49 台 VICE FM 伴学电台，数据 100% 掌握在自己手里。</p>
+
+</td></tr>
 </table>
 
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
-<p><sub>05 / 桌面伙伴</sub></p>
+<p><sub>06 / 桌面伙伴</sub></p>
 <h3><img src="./assets/kimi-work-pets.png" height="22" alt="" /> &nbsp;<a href="https://caseclose.github.io/kimi-work-pets/">Kimi Work Pets</a></h3>
 <p><a href="https://github.com/caseclose/kimi-work-pets/stargazers"><img src="https://img.shields.io/github/stars/caseclose/kimi-work-pets?style=flat-square&amp;label=stars&amp;color=377d76" alt="kimi-work-pets stars" /></a> <a href="https://caseclose.github.io/kimi-work-pets/" title="展示与演示"><img height="20" src="./assets/actions/gallery-zh.svg" alt="展示与演示" /></a></p>
 <p>为 Kimi Work 一键安装 14 款 Codex Pets 社区精灵，支持悬停交互与视线跟随转头，适配 macOS / Windows。</p>
 
 </td>
 <td width="50%" valign="top">
-<p><sub>06 / 日常工具</sub></p>
+<p><sub>07 / 日常工具</sub></p>
 <h3><img src="./assets/work-encourager.png" height="22" alt="" /> &nbsp;<a href="https://github.com/caseclose/work-encourager-open">Work Encourager</a></h3>
 <p><a href="https://github.com/caseclose/work-encourager-open/stargazers"><img src="https://img.shields.io/github/stars/caseclose/work-encourager-open?style=flat-square&amp;label=stars&amp;color=377d76" alt="work-encourager-open stars" /></a> <a href="https://caseclose.github.io/work-encourager-open/" title="在线体验"><img height="20" src="./assets/actions/demo-zh.svg" alt="在线体验" /></a> <a href="https://github.com/caseclose/work-encourager-open/releases/latest" title="macOS"><img height="20" src="./assets/actions/download-zh.svg" alt="macOS" /></a></p>
 <p>把每一分钟的工作转化为可视化收入进度与目标反馈，提供交互式网页版和 macOS 原生菜单栏应用。</p>
@@ -128,14 +135,14 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<p><sub>07 / 任务管理</sub></p>
+<p><sub>08 / 任务管理</sub></p>
 <h3><img src="./assets/cadence.svg" height="22" alt="" /> &nbsp;<a href="https://caseclose.github.io/cadence/">Cadence</a></h3>
 <p> <a href="https://caseclose.github.io/cadence/" title="项目主页"><img height="20" src="./assets/actions/project-zh.svg" alt="项目主页" /></a></p>
 <p>受操作系统 CPU 调度启发的多任务时间管理器，支持任务挂起与自适应退避轮询提醒。</p>
 
 </td>
 <td width="50%" valign="top">
-<p><sub>08 / 行情看板</sub></p>
+<p><sub>09 / 行情看板</sub></p>
 <h3><a href="https://github.com/caseclose/stock-assistant">Stock-assistant</a></h3>
 <p> <a href="https://github.com/caseclose/stock-assistant" title="仓库"><img height="20" src="./assets/actions/repository-zh.svg" alt="仓库" /></a></p>
 <p>美股多周期看板与综合信号分析系统，包含自选股、多周期图表与综合信号。<br /><sub>FastAPI · Next.js · Alpaca</sub></p>
@@ -144,14 +151,14 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<p><sub>09 / 原生 MACOS</sub></p>
+<p><sub>10 / 原生 MACOS</sub></p>
 <h3><img src="./assets/youtubemusic.png" height="22" alt="" /> &nbsp;<a href="https://github.com/caseclose/YouTubeMusic-MacOS">YouTubeMusic-MacOS</a></h3>
 <p> <a href="https://github.com/caseclose/YouTubeMusic-MacOS" title="仓库"><img height="20" src="./assets/actions/repository-zh.svg" alt="仓库" /></a></p>
 <p>原生 macOS YouTube Music 桌面客户端，支持媒体键、状态栏托盘与控制中心集成。</p>
 
 </td>
 <td width="50%" valign="top">
-<p><sub>10 / 写作工具</sub></p>
+<p><sub>11 / 写作工具</sub></p>
 <h3><img src="./assets/mymd-editor.svg" height="22" alt="" /> &nbsp;<a href="https://github.com/caseclose/mymd-editor">Mymd-editor</a></h3>
 <p> <a href="https://github.com/caseclose/mymd-editor" title="仓库"><img height="20" src="./assets/actions/repository-zh.svg" alt="仓库" /></a></p>
 <p>Typora 风格的 Windows Markdown 编辑器。<br /><sub>Electron · Milkdown</sub></p>

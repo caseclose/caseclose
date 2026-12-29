@@ -107,19 +107,26 @@
 <p><b>Supervisor model plugin for DeepSeek Harness (DSH) — listed on the official DSH Plugin Market &amp; npm with 1.6k+ downloads.</b> Watches main-agent sessions and asks an independent supervisor model (with PTC sub-tool awareness) to inject a sanitized one-line <code>notice</code> via <code>agent.steer()</code> whenever the main model loops silently on tool calls or tries to end a turn with zero user-visible text. Zero runtime dependencies, with per-turn abort guards, <code>agent/disposed</code> cleanup, consecutive circuit-breaking, mid-turn steer quota reset, static fallback, and a native Settings GUI schema.</p>
 
 </td></tr>
+<tr><td colspan="2">
+<p><sub>05 / AI-NATIVE LIFE OS &amp; HUD</sub></p>
+<h3><img src="./assets/vice-life-hud.svg" height="22" alt="" /> &nbsp;<a href="https://caseclose.github.io/vice-life-hud/">VICE LIFE HUD</a></h3>
+<p><a href="https://github.com/caseclose/vice-life-hud/stargazers"><img src="https://img.shields.io/github/stars/caseclose/vice-life-hud?style=flat-square&amp;label=stars&amp;color=377d76" alt="vice-life-hud stars" /></a> <a href="https://caseclose.github.io/vice-life-hud/" title="Project page"><img height="20" src="./assets/actions/project-en.svg" alt="Project page" /></a> <a href="https://caseclose.github.io/vice-life-hud/demo/" title="Live demo"><img height="20" src="./assets/actions/demo-en.svg" alt="Live demo" /></a> <a href="https://github.com/caseclose/vice-life-hud" title="Repository"><img height="20" src="./assets/actions/repository-en.svg" alt="Repository" /></a></p>
+<p><b>Local-first, Git-backed, AI-native Life OS &amp; gamified real-time HUD.</b> Turns plain Markdown journals, append-only behavioral JSONL streams, and an isolated private finance ledger into a live 5-theme command center — complete with a native Swift macOS menu bar companion app, Cloudflare Pages / Vercel private PWA sync, and a 49-station VICE FM companion radio.</p>
+
+</td></tr>
 </table>
 
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
-<p><sub>05 / DESKTOP COMPANIONS</sub></p>
+<p><sub>06 / DESKTOP COMPANIONS</sub></p>
 <h3><img src="./assets/kimi-work-pets.png" height="22" alt="" /> &nbsp;<a href="https://caseclose.github.io/kimi-work-pets/">Kimi Work Pets</a></h3>
 <p><a href="https://github.com/caseclose/kimi-work-pets/stargazers"><img src="https://img.shields.io/github/stars/caseclose/kimi-work-pets?style=flat-square&amp;label=stars&amp;color=377d76" alt="kimi-work-pets stars" /></a> <a href="https://caseclose.github.io/kimi-work-pets/" title="Gallery &amp; demo"><img height="20" src="./assets/actions/gallery-en.svg" alt="Gallery &amp; demo" /></a></p>
 <p>One-click installation of 14 Codex Pets community sprites for Kimi Work. Hover interactions and gaze-following head tracking on macOS &amp; Windows.</p>
 
 </td>
 <td width="50%" valign="top">
-<p><sub>06 / EVERYDAY TOOLS</sub></p>
+<p><sub>07 / EVERYDAY TOOLS</sub></p>
 <h3><img src="./assets/work-encourager.png" height="22" alt="" /> &nbsp;<a href="https://github.com/caseclose/work-encourager-open">Work Encourager</a></h3>
 <p><a href="https://github.com/caseclose/work-encourager-open/stargazers"><img src="https://img.shields.io/github/stars/caseclose/work-encourager-open?style=flat-square&amp;label=stars&amp;color=377d76" alt="work-encourager-open stars" /></a> <a href="https://caseclose.github.io/work-encourager-open/" title="Live demo"><img height="20" src="./assets/actions/demo-en.svg" alt="Live demo" /></a> <a href="https://github.com/caseclose/work-encourager-open/releases/latest" title="macOS"><img height="20" src="./assets/actions/download-en.svg" alt="macOS" /></a></p>
 <p>A real-time earnings tracker that turns working minutes into visible progress and motivating goals. Web app and native macOS menu bar utility.</p>
@@ -128,14 +135,14 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<p><sub>07 / TASK MANAGEMENT</sub></p>
+<p><sub>08 / TASK MANAGEMENT</sub></p>
 <h3><img src="./assets/cadence.svg" height="22" alt="" /> &nbsp;<a href="https://caseclose.github.io/cadence/">Cadence</a></h3>
 <p> <a href="https://caseclose.github.io/cadence/" title="Project page"><img height="20" src="./assets/actions/project-en.svg" alt="Project page" /></a></p>
 <p>A CPU-scheduling-inspired task manager for multi-task life, with task suspension and adaptive backoff polling reminders.</p>
 
 </td>
 <td width="50%" valign="top">
-<p><sub>08 / MARKET DASHBOARD</sub></p>
+<p><sub>09 / MARKET DASHBOARD</sub></p>
 <h3><a href="https://github.com/caseclose/stock-assistant">Stock-assistant</a></h3>
 <p> <a href="https://github.com/caseclose/stock-assistant" title="Repository"><img height="20" src="./assets/actions/repository-en.svg" alt="Repository" /></a></p>
 <p>US equities reference dashboard: watchlists, multi-timeframe charts, and composite signals.<br /><sub>FastAPI · Next.js · Alpaca</sub></p>
@@ -144,14 +151,14 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<p><sub>09 / NATIVE MACOS</sub></p>
+<p><sub>10 / NATIVE MACOS</sub></p>
 <h3><img src="./assets/youtubemusic.png" height="22" alt="" /> &nbsp;<a href="https://github.com/caseclose/YouTubeMusic-MacOS">YouTubeMusic-MacOS</a></h3>
 <p> <a href="https://github.com/caseclose/YouTubeMusic-MacOS" title="Repository"><img height="20" src="./assets/actions/repository-en.svg" alt="Repository" /></a></p>
 <p>A native YouTube Music desktop client with media keys, menu bar tray, and Control Center integration.</p>
 
 </td>
 <td width="50%" valign="top">
-<p><sub>10 / WRITING TOOLS</sub></p>
+<p><sub>11 / WRITING TOOLS</sub></p>
 <h3><img src="./assets/mymd-editor.svg" height="22" alt="" /> &nbsp;<a href="https://github.com/caseclose/mymd-editor">Mymd-editor</a></h3>
 <p> <a href="https://github.com/caseclose/mymd-editor" title="Repository"><img height="20" src="./assets/actions/repository-en.svg" alt="Repository" /></a></p>
 <p>A Typora-style Markdown editor for Windows.<br /><sub>Electron · Milkdown</sub></p>
